@@ -6,7 +6,7 @@ require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
 	github.com/apache/cloudstack-go/v2 v2.19.1
 	github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261121100112-4f3eae96e8d2
-	github.com/cloudfoundry/bosh-utils v0.0.678
+	github.com/cloudfoundry/bosh-utils v0.0.681
 	github.com/google/uuid v1.6.0
 	github.com/onsi/ginkgo v1.16.5
 	github.com/onsi/gomega v1.44.0
